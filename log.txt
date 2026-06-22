@@ -1,0 +1,4 @@
+Book Added: Python Basics
+Book Added: java programming
+Book Issued: Python Basics
+Book Deleted: java programming
